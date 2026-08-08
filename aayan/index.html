@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Contact Us Form</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at center, #1b6ca8 0%, #092545 70%, #051329 100%);
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Abstract Geometric Background Accents */
+        body::before, body::after {
+            content: '';
+            position: absolute;
+            z-index: 1;
+            border: 2px solid rgba(0, 162, 255, 0.15);
+        }
+
+        body::before {
+            width: 150px;
+            height: 150px;
+            top: 20%;
+            left: 10%;
+            transform: rotate(35deg);
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+
+        body::after {
+            width: 250px;
+            height: 250px;
+            bottom: 10%;
+            right: 5%;
+            transform: rotate(-15deg);
+            background: linear-gradient(135deg, rgba(0, 162, 255, 0.05), transparent);
+        }
+
+        /* Main Container Card */
+        .contact-card {
+            position: relative;
+            z-index: 10;
+            width: 100%;
+            max-width: 550px;
+            background-color: #00ff40; /* Solid dark blue core */
+            border: 3px solid #00d2ff;  /* Vibrant cyan border glow */
+            padding: 40px 50px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 
+                        0 0 30px rgba(63, 120, 133, 0.2);
+            text-align: center;
+        }
+
+        /* Typography */
+        .contact-card h2 {
+            color: #4b1e1e;
+            font-size: 2.2rem;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        .contact-card p {
+            color: rgba(114, 207, 8, 0.7);
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        /* Form Layout */
+        .form-group {
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        /* Floating Interactive Input Lines */
+        .form-control {
+            width: 100%;
+            background: transparent;
+            border: none;
+            border-bottom: 1.5px solid rgba(255, 255, 255, 0.4);
+            padding: 10px 0;
+            color: #ffffff;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-control:focus {
+            border-bottom-color: #d40f30; /* Lights up cyan on focus */
+        }
+
+        /* Textarea customization */
+        textarea.form-control {
+            resize: none;
+            height: 80px;
+        }
+
+        /* Placeholder Styling */
+        .form-control::placeholder {
+            color: rgba(0, 62, 233, 0.4);
+            font-style: italic;
+            font-size: 0.95rem;
+        }
+
+        /* Futuristic Submit Button */
+        .submit-btn {
+            background: transparent;
+            border: 2px solid #ffffff;
+            color: #ffffff;
+            padding: 10px 30px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover {
+            background-color: #ffffff;
+            color: #1a237e;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contact-card">
+        <h2>Contact Us</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
+        
+        <form action="#" method="POST">
+            <div class="form-group">
+                <input type="text" class="form-control" placeholder="Your Name" required>
+            </div>
+            
+            <div class="form-group">
+                <input type="email" class="form-control" placeholder="Your Email" required>
+            </div>
+            
+            <div class="form-group">
+                <textarea class="form-control" placeholder="Your Message" required></textarea>
+            </div>
+            
+            <button type="submit" class="submit-btn">Submit +</button>
+        </form>
+    </div>
+
+</body>
+</html>
+ 
+</body>
+</html>
